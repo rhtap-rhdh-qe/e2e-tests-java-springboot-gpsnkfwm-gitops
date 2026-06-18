@@ -12,5 +12,5 @@ spec:
   template:
     spec:
       containers:
-        - image: quay.io/rhtap_qe/e2e-tests-java-springboot-gpsnkfwm:e4f2345eabc01788a1863a5d2aa590020807583e
+        - image: quay.io/rhtap_qe/e2e-tests-java-springboot-gpsnkfwm:9ff5fa25c093c989a18dbee22e039f49713b2181
           name: container-image
